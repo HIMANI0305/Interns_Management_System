@@ -1,0 +1,102 @@
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.csproj.AssemblyReference.cache
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.AssemblyInfoInputs.cache
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.AssemblyInfo.cs
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.csproj.CoreCompileInputs.cache
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.RazorAssemblyInfo.cache
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.RazorAssemblyInfo.cs
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\appsettings.json
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\K_assign.staticwebassets.runtime.json
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\K_assign.exe
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\K_assign.deps.json
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\K_assign.runtimeconfig.json
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\K_assign.dll
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\K_assign.pdb
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\Npgsql.dll
+C:\Users\01\Desktop\K_assign\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.K_assign.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.build.K_assign.props
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.K_assign.props
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.K_assign.props
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\scopedcss\bundle\K_assign.styles.css
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\scopedcss\projectbundle\K_assign.bundle.scp.css
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.csproj.Up2Date
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.dll
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\refint\K_assign.dll
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.pdb
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\K_assign.genruntimeconfig.cache
+C:\Users\01\Desktop\K_assign\obj\Debug\net8.0\ref\K_assign.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\appsettings.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\K_assign.staticwebassets.runtime.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\K_assign.exe
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\K_assign.deps.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\K_assign.runtimeconfig.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\K_assign.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\K_assign.pdb
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\Npgsql.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.csproj.AssemblyReference.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.AssemblyInfoInputs.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.AssemblyInfo.cs
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.csproj.CoreCompileInputs.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.RazorAssemblyInfo.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.RazorAssemblyInfo.cs
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.K_assign.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.build.K_assign.props
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.K_assign.props
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.K_assign.props
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\scopedcss\bundle\K_assign.styles.css
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\scopedcss\projectbundle\K_assign.bundle.scp.css
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.csproj.Up2Date
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\refint\K_assign.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.pdb
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\K_assign.genruntimeconfig.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign\K_assign\obj\Debug\net8.0\ref\K_assign.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\appsettings.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\K_assign.staticwebassets.runtime.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\K_assign.exe
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\K_assign.deps.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\K_assign.runtimeconfig.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\K_assign.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\K_assign.pdb
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\Npgsql.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.csproj.AssemblyReference.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.AssemblyInfoInputs.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.AssemblyInfo.cs
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.csproj.CoreCompileInputs.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.RazorAssemblyInfo.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.RazorAssemblyInfo.cs
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.K_assign.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.build.K_assign.props
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.K_assign.props
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.K_assign.props
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\scopedcss\bundle\K_assign.styles.css
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\scopedcss\projectbundle\K_assign.bundle.scp.css
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.csproj.Up2Date
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\refint\K_assign.dll
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.pdb
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\K_assign.genruntimeconfig.cache
+C:\Users\Himani Deshmukh\OneDrive\Attachments\Desktop\K_assign_MVC\K_assign\obj\Debug\net8.0\ref\K_assign.dll

@@ -1,0 +1,85 @@
+@using K_assign.Models
+@model IEnumerable<InternClass>
+
+
+@{
+    ViewData["Title"] = "Intern Management";
+}
+
+<div class="container mt-4">
+
+    <h2 class="mb-3">Intern Management</h2>
+
+    <a asp-action="Insert" class="btn btn-primary mb-3">
+        Add New Intern
+    </a>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+           <tr>
+    <th>Intern Id</th>
+    <th>Intern Name</th>
+    <th>Gender</th>
+    <th>Date Of Presentation</th>
+    <th>Status</th>
+    <th>Topic</th>
+    <th>Topic Image</th>
+    <th>Actions</th>
+</tr>
+
+        </thead>
+
+        <tbody>
+            @if (Model != null && Model.Any())
+            {
+                foreach (var item in Model)
+                {
+                    <tr><td>@item.InternId</td>
+<td>@item.InternName</td>
+<td>@(item.Gender == "M" ? "Male" : "Female")</td>
+<td>@item.DateOfPresentation.ToString("dd/MM/yyyy")</td>
+<td>@(item.Status ? "Presented" : "Not Presented")</td>
+<td>@item.AssignedTopic?.TopicName</td>
+<td>
+    @if (!string.IsNullOrEmpty(item.TopicImage))
+    {
+        <img src="@item.TopicImage" width="80" height="80" class="img-thumbnail" />
+    }
+</td>
+<td>
+    <a asp-action="Details"
+       asp-route-id="@item.InternId"
+       class="btn btn-sm btn-info">
+        Details
+    </a>
+
+    <a asp-action="Update"
+       asp-route-id="@item.InternId"
+       class="btn btn-sm btn-warning">
+        Edit
+    </a>
+
+    <a asp-action="Delete"
+       asp-route-id="@item.InternId"
+       class="btn btn-sm btn-danger"
+       onclick="return confirm('Are you sure?')">
+        Delete
+    </a>
+</td>
+
+                    </tr>
+                }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="6" class="text-center">
+                        No Intern Records Found
+                    </td>
+                </tr>
+            }
+        </tbody>
+
+    </table>
+
+</div>

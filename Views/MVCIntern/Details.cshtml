@@ -1,0 +1,45 @@
+@model K_assign.Models.InternClass
+
+<div class="container mt-4">
+
+    <h2>Intern Details</h2>
+
+    <table class="table table-bordered">
+        <tr>
+            <th>Intern Id</th>
+            <td>@Model.InternId</td>
+        </tr>
+        <tr>
+            <th>Name</th>
+            <td>@Model.InternName</td>
+        </tr>
+        <tr>
+            <th>Gender</th>
+            <td>@Model.Gender</td>
+        </tr>
+        <tr>
+            <th>Date</th>
+            <td>@Model.DateOfPresentation.ToString("dd/MM/yyyy")</td>
+        </tr>
+        <tr>
+            <th>Status</th>
+            <td>@(Model.Status ? "Presented" : "Not Presented")</td>
+        </tr>
+        <tr>
+            <th>Topic</th>
+            <td>@Model.AssignedTopic?.TopicName</td>
+        </tr>
+        <tr>
+            <th>Image</th>
+            <td>
+                @if (!string.IsNullOrEmpty(Model.TopicImage))
+                {
+                    <img src="@Model.TopicImage" width="150" />
+                }
+            </td>
+        </tr>
+    </table>
+
+    <a asp-action="GetAll" class="btn btn-secondary">Back</a>
+
+</div>
